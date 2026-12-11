@@ -1,0 +1,21 @@
+name: "FrameSprite"
+description: "AI 2D game sprite sheet and animation studio. Generate sprite animations from text or animate character images into transparent PNGs, GIFs, and sprite sheets."
+source_url: "https://www.framesprite.com/"
+featured: false
+category:
+  - "pixel-art"
+  - "animation"
+  - "games-game-dev"
+tags: []
+collection: "image"
+icon_url: "https://www.framesprite.com/favicon.ico"
+markdown: |-
+  ## Overview
+
+  FrameSprite is an AI-powered 2D game sprite sheet and animation studio for game developers and pixel artists. Generate game-ready sprite animations from text prompts or animate a single static character image into multi-frame idle, walk, run, attack, jump, and hurt cycles.
+
+  Key workflow capabilities include chroma-key background removal with edge decontamination, pixel-aligned sprite sheet grid packing, and direct export to transparent PNG frames, looping GIFs, and sprite sheets ready for Unity, Godot, and Cocos.
+
+  ## Links
+
+  - Website: <https://www.framesprite.com/>
