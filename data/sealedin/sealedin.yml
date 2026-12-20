@@ -1,0 +1,11 @@
+name: "SealedIn"
+description: "SealedIn is a privacy-focused AI router with no registration, uncensored models and abliterated routes. Its free read-only MCP endpoint discovers models, prices and documentation; inference is separately prepaid."
+source_url: "https://sealedin.ai/"
+featured: false
+category:
+  - "llm-gateways"
+tags:
+  - "api"
+collection: "models-infrastructure"
+markdown: "## Access and pricing\n\nNo account, email or registration required. Inference is prepaid; public MCP discovery is free without an API key.\n\n## Links\n\n- Website: https://sealedin.ai/\n- Models and pricing: https://sealedin.ai/models\n- MCP setup: https://sealedin.ai/mcp\n- Privacy architecture and beta trust limits: https://sealedin.ai/trust\n"
+updated_at: "2026-12-20 12:00"
