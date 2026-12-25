@@ -1,0 +1,13 @@
+name: "Velour"
+description: "Velour is an iPhone app that re-renders your selfie in a chosen aesthetic look while keeping your face, with a free on-device editor."
+source_url: "https://velourcam.com/"
+featured: false
+category:
+  - "photo-editors"
+tags:
+  - "Mobile App"
+  - "Free Plan"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/velourcam.com.ico"
+markdown: "## Overview\n\nVelour is an AI photo app for iPhone. You pick a look from its library, add a selfie, and get the photo re-rendered in that look with your face kept: the light, styling and setting change. It also has a free on-device editor. If a look fails, the credit is refunded. Original selfies are deleted after 7 days and are not used to train Velour's own models. For ages 13 and up.\n\n## Pricing\n\nThe first look and the on-device editor are free. Velour Plus is $6.99 a week or $49.99 a year with credits included, and one-off credit packs start at $4.99.\n\n## Links\n\n- Website: <https://velourcam.com/>\n- App Store: <https://apps.apple.com/app/velour-ai-photo-looks/id6843408405>\n\nListed under AI Photo Editors.\n"
+updated_at: "2026-12-25 15:40"
