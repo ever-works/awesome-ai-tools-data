@@ -1,0 +1,13 @@
+name: "UnlimitedSVG.org"
+description: "Hosted image-to-SVG converter that runs Baidu's open-source Unlimited-SVG model in the cloud, with 3 free AI conversions and paid monthly credits."
+source_url: "https://unlimitedsvg.org/"
+featured: false
+category:
+  - "graphic-design"
+  - "image-to-image"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/unlimitedsvg.org.ico"
+markdown: "## Overview\n\nUnlimitedSVG.org is a hosted image-to-SVG converter. It turns PNG, JPG or WebP images into editable SVG, either with a local trace in the browser or with AI conversion that runs Baidu's open-source Unlimited-SVG model (MIT license) on cloud GPUs. It is a third-party hosting of that model, not Baidu's own service. Text in the output is kept as outlines, not as editable text.\n\n## Pricing\n\n3 free live AI conversions. Starter is $9.90 a month for 60 credits and Pro is $29.90 a month for 200 credits. One credit is one standard SVG; ultra-detail mode uses two.\n\n## Links\n\n- Website: <https://unlimitedsvg.org/>\n"
+updated_at: "2026-12-25 09:50"
