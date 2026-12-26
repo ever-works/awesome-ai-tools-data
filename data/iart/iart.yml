@@ -1,0 +1,13 @@
+name: "iArt"
+description: "iArt is an AI motion graphics agent that helps users create motion graphics from prompts, refine them through conversational edits, and export videos for logo animation, kinetic typography and explainers."
+source_url: "https://www.iart.ai/"
+featured: false
+category:
+  - "animation"
+  - "video-generators"
+tags:
+  - "Free Plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/iart.ai.ico"
+markdown: "## Overview\n\niArt is an AI motion graphics agent that helps users create motion graphics from prompts, refine them through conversational edits, and export videos for logo animation, kinetic typography and explainers.\n\n## Pricing\n\nThe free plan includes a $1 signup credit and a shareable link, without video export. Paid plans with export are Pro at $20, Ultra at $50 and Max at $100 a month.\n\n## Links\n\n- Website: <https://www.iart.ai/>\n\nListed under Animation & Cartoons, AI Video Generators.\n"
+updated_at: "2026-12-26 12:30"
