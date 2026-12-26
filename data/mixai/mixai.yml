@@ -1,0 +1,13 @@
+name: "MixAI"
+description: "MixAI gives developers access to chat and image generation models through a hosted API. Its public catalog lists request formats and prices by model and routing group."
+source_url: "https://imixai.xyz/"
+featured: false
+category:
+  - "llm-gateways"
+  - "model-apis-hosting"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://imixai.xyz/brand/imixai.png"
+markdown: "## Overview\n\nMixAI is a hosted API gateway for applications that use multiple model families. Its public catalog shows which request formats each model accepts.\n\n## Features\n\n- Use an OpenAI-compatible client with the base URL `https://imixai.xyz/v1`.\n- Check support for Anthropic Messages, Chat Completions and image generation by model.\n- Compare prices for the same model across routing groups.\n\n## Pricing\n\nAPI calls are paid. Rates depend on the selected model and routing group. Browsing the catalog does not require an API key.\n\n## Links\n\n- [Website](https://imixai.xyz/)\n- [Model catalog and pricing](https://imixai.xyz/pricing)\n- [Model data in JSON](https://imixai.xyz/api/pricing)\n"
+updated_at: "2026-12-26 03:44"
