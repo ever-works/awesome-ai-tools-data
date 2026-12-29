@@ -1,0 +1,13 @@
+name: "ModelSnap"
+description: "Turns a flat-lay, hanger or ghost-mannequin photo of a garment into on-model listing images for online stores, using AI models. New accounts get 60 free credits, enough for up to 6 images."
+source_url: "https://modelsnap.app/"
+featured: false
+category:
+  - "fashion-try-on"
+  - "image-generators"
+tags:
+  - "free-trial"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/modelsnap.app.ico"
+markdown: "## Overview\n\nModelSnap makes product images for clothing sellers. You upload one flat-lay, hanger or ghost-mannequin photo, choose an AI model and a scene, and get listing images for stores such as Shopify, Amazon and Etsy. The models are fictional adults.\n\n## Features\n\n- On-model photos from a single garment photo\n- Model swap in an existing photo\n- Built-in and custom AI models\n- 1K and 2K images as JPG or PNG, without a watermark\n\n## Pricing\n\nNew accounts get 60 one-time credits without a card; one product image uses 10. Plans run from $19 a month for 60 photos to $99 a month for 500 photos. Failed images are not charged.\n\n## Links\n\n- Website: <https://modelsnap.app/>\n- Pricing: <https://modelsnap.app/pricing>\n\nListed under Fashion & Virtual Try-On, AI Image Generators.\n"
+updated_at: "2026-12-29 08:13"
