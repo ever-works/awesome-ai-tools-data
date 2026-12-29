@@ -1,0 +1,14 @@
+name: "AI Christmas"
+description: "Combines up to 6 separate photos of family members and pets into one Christmas portrait, with a printable card and a short video. The first watermarked preview is free without an account."
+source_url: "https://aichristmas.io/"
+featured: false
+category:
+  - "image-generators"
+  - "photo-editors"
+tags:
+  - "free-trial"
+  - "privacy-focused"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/aichristmas.io.ico"
+markdown: "## Overview\n\nAI Christmas makes one family portrait from photos taken separately. You upload one photo of each person or pet, up to six, and pick a scene. Photos are created with Google Gemini image models and videos with Seedance; the service says it is independent of Google.\n\n## Features\n\n- Portrait of up to six people and pets from separate photos\n- 4K paid photos and a 5x7 print file at 300 dpi\n- Online greeting card and 10-second video\n- Uploads, photos and videos are deleted within 7 days and not used for training\n\n## Pricing\n\nOne watermarked preview and one retry are free, without an account or card. One-time packs cost $4.99 for 4 credits, $9.99 for 12, $19.99 for 50, $39.99 for 120 and $99.99 for 350. A photo uses 1 credit and a video 10.\n\n## Links\n\n- Website: <https://aichristmas.io/>\n- Pricing: <https://aichristmas.io/pricing>\n\nListed under AI Image Generators, AI Photo Editors.\n"
+updated_at: "2026-12-29 08:13"
