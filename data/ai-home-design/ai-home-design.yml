@@ -1,0 +1,12 @@
+name: "AI Home Design"
+description: "Home planning tool that turns a floor plan image, PDF or sketch into an editable 2D layout and a 3D walkthrough, and restyles room photos. Drawing and 3D views are free; AI tools use credits."
+source_url: "https://ai-homedesign.app/"
+featured: false
+category:
+  - "interior-architecture"
+tags:
+  - "free-plan"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/ai-homedesign.app.ico"
+markdown: "## Overview\n\nAI Home Design turns a floor plan image, PDF or hand sketch into editable walls at real scale, shows the layout as a 3D walkthrough and restyles photos of rooms while keeping walls and windows. It is a different product from AI HomeDesign at aihomedesign.com.\n\n## Features\n\n- Floor plan recognition from JPG, PNG, PDF or sketches\n- 2D drawing with furniture and scale calibration, plus 3D views\n- Floor plan drafts from an area and room count\n- Room photo restyling and renders from the floor plan\n- CAD DXF and PDF proposal exports on the Pro and Studio plans\n\n## Pricing\n\n2D drawing and 3D views are free, and a new account gets 25 credits for the AI tools. One-time packs cost $12.99 for 80 credits, $29.99 for 200 and $59.99 for 480, and do not expire. Monthly plans start at $14.99.\n\n## Links\n\n- Website: <https://ai-homedesign.app/>\n- Pricing: <https://ai-homedesign.app/pricing>\n\nListed under Interior & Architecture.\n"
+updated_at: "2026-12-29 08:13"
