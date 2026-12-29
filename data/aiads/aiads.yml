@@ -1,0 +1,13 @@
+name: "AIAds"
+description: "Makes short video ads and ad images from text or a product photo for TikTok, YouTube, Instagram, Facebook and X. One-time credit packs from $9.90, no subscription."
+source_url: "https://aiads.im/"
+featured: false
+category:
+  - "ugc-ad-videos"
+  - "advertising"
+  - "video-generators"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/aiads.im.ico"
+markdown: "## Overview\n\nAIAds turns a text prompt or a product photo into short ad clips and ad images for social networks. It runs third-party models such as Seedance 2.0, Kling 4.0, Veo 3.1 and GPT Image, and has a studio for talking presenter ads with lip-sync.\n\n## Features\n\n- Video hooks of 5 or 10 seconds at 480p or 720p\n- Ad images and product visuals\n- Presenter ads with lip-sync and voiceover\n- Guest checkout, no account needed to buy\n\n## Pricing\n\nOne-time packs cost $9.90 for 180 credits, $49.90 for 1,050 and $99 for 2,100. A 480p clip uses 26 credits and a 720p clip 38. Credits do not expire, and failed runs return them.\n\n## Links\n\n- Website: <https://aiads.im/>\n- Pricing: <https://aiads.im/pricing>\n\nListed under UGC & Ad Videos, Advertising, AI Video Generators.\n"
+updated_at: "2026-12-29 08:13"
