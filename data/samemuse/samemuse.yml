@@ -1,0 +1,14 @@
+name: "SameMuse"
+description: "Clothes changer that puts a garment from a product photo or store screenshot onto a photo of a person, keeping the face, pose and body proportions. The first standard try-on is free without an account."
+source_url: "https://samemuse.com/"
+featured: false
+category:
+  - "fashion-try-on"
+  - "photo-editors"
+tags:
+  - "free-trial"
+  - "privacy-focused"
+collection: "image"
+icon_url: "https://icons.duckduckgo.com/ip3/samemuse.com.ico"
+markdown: "## Overview\n\nSameMuse shows how clothes look on a person. You upload a portrait and a garment image, such as a product photo, a flat lay or a store screenshot, and it replaces the outfit while keeping the face, pose and body proportions. The result is a style preview, not a size guarantee.\n\n## Features\n\n- Garment try-on from a product photo, flat lay or screenshot\n- Tools for outfit, clothing color, pose and hairstyle changes\n- Standard and HD output\n- Photos and results are deleted after seven days and are not used for training\n\n## Pricing\n\nThe first standard try-on is free without an account. One-time packs start at $3.99 and their credits do not expire. A monthly plan costs $9.99 for 500 credits; a standard try-on uses 10 credits and HD uses 20.\n\n## Links\n\n- Website: <https://samemuse.com/>\n- Pricing: <https://samemuse.com/pricing>\n\nListed under Fashion & Virtual Try-On, AI Photo Editors.\n"
+updated_at: "2026-12-29 08:13"

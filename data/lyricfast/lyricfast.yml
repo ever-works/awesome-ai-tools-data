@@ -1,0 +1,12 @@
+name: "LyricFast"
+description: "Lyric video maker that transcribes the vocals of an uploaded song, syncs the lyrics word by word and exports a 1080p video. Editing and full-song previews are free; exports use credits."
+source_url: "https://lyricfast.com/"
+featured: false
+category:
+  - "video-generators"
+tags:
+  - "free-plan"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/lyricfast.com.ico"
+markdown: "## Overview\n\nLyricFast turns a song into a lyric video. It transcribes the vocals and times each word, you correct the lyrics and pick a style, and it exports a 1080p MP4. The same audio and lyrics can be reused to plan scenes for an AI music video.\n\n## Features\n\n- Word-level sync for songs of up to 10 minutes\n- MP4 export in 16:9, 9:16 and 1:1\n- Caption export as SRT, VTT, LRC and TXT\n- Karaoke, visualizer and music video tools\n\n## Pricing\n\nPreview and editing are free. A 1080p export costs 10 credits per minute. One-time packs cost $9 for 100 credits, $24 for 350 and $59 for 1,000, and do not expire. Plans start at $12 a month.\n\n## Links\n\n- Website: <https://lyricfast.com/>\n- Pricing: <https://lyricfast.com/pricing>\n\nListed under AI Video Generators.\n"
+updated_at: "2026-12-29 08:13"

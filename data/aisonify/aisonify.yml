@@ -1,0 +1,11 @@
+name: "AISonify"
+description: "Turns lyrics or a short description into a song with vocals or an instrumental track in the browser, and can extend existing music. Paid plans from $14.90 a month."
+source_url: "https://aisonify.com/"
+featured: false
+category:
+  - "music-generators"
+tags: []
+collection: "audio-voice-music"
+icon_url: "https://icons.duckduckgo.com/ip3/aisonify.com.ico"
+markdown: "## Overview\n\nAISonify generates songs from text. You enter lyrics or describe a style, mood and theme, choose vocals or an instrumental, and get a track to preview and download. It also has a music extender and a lyrics generator.\n\n## Features\n\n- Songs from lyrics or a description, with vocals or instrumental\n- Music extender and lyrics generator\n- MP3, WAV and MIDI downloads on paid plans\n- Commercial license on paid plans\n\n## Pricing\n\nBasic costs $14.90 a month, Premium $29.90 and Enterprise $99.90, with lower monthly prices on yearly billing. The newest model, V4.0, comes only with yearly plans.\n\n## Links\n\n- Website: <https://aisonify.com/>\n- Pricing: <https://aisonify.com/pricing>\n\nListed under Music Generators.\n"
+updated_at: "2026-12-29 08:13"
