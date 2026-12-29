@@ -5,7 +5,7 @@ Grades.com is review management software for businesses, multi-location brands a
 ## Features
 
 - One review inbox across review sites and locations, with alerts for new reviews
-- AI reply drafts for a person to approve, with an option to auto-approve later ones
+- AI reply drafts for approval; on Premium, replies can also post to Google automatically
 - Review Generation: review requests by email and text, a review page and QR code
 - Review widgets and showcases for the business's website
 - AI Reputation: what ChatGPT, Gemini, Perplexity and Claude say about the business, an AI sentiment score and the review sites they cite
