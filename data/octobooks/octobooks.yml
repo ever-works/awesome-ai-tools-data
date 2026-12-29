@@ -1,0 +1,15 @@
+name: "Octobooks"
+description: "Accounting software for the UK, Germany and Austria that Claude can run through a hosted MCP connector: it reads the books, books and proposes entries, and matches bank lines, while the user sets what needs a human release. REST API on every plan, from 15 GBP a month, 7 days free."
+source_url: "https://octobooks.ai/"
+featured: false
+category:
+  - "accounting"
+  - "tax"
+tags:
+  - "api"
+  - "free-trial"
+  - "plugin"
+collection: "business-finance"
+icon_url: "https://octobooks.ai/favicon.ico"
+markdown: "## Overview\n\nOctobooks is accounting software for companies and sole traders in the UK, Germany and Austria, built to be run by an AI assistant. Claude and other MCP clients work in the books through its hosted connector: they read the books, propose and book entries, and upload documents, while the user sets which entries, invoices and returns need a person to release them.\n\n## Features\n\n- Hosted MCP connector for Claude with OAuth sign in and three consent scopes: read the books, book and propose, upload documents\n- Bank lines matched to invoices and receipts, with open questions listed for the user instead of guessed\n- Invoices in GBP or EUR with payment reminders on a set schedule, sending off until the user switches it on\n- VAT figures from the same books, for UK VAT returns, the German UStVA and the Austrian UVA\n- REST API with webhooks on every plan\n\nUK VAT returns are prepared in full, but can't be sent to HMRC from Octobooks yet.\n\n## Pricing\n\nSolo 15 GBP or 19 EUR a month, Starter 29 and Growth 59 in either currency, before VAT. 7 days free, no card needed.\n\n## Links\n\n- Website: <https://octobooks.ai/>\n- Pricing: <https://octobooks.ai/pricing.html>\n- MCP connector docs: <https://octobooks.ai/docs/connector.html>\n\nListed under Accounting & Bookkeeping, Tax.\n"
+updated_at: "2026-12-29 16:50"
