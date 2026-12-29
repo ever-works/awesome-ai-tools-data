@@ -5,7 +5,7 @@ Grades.com is review management software for businesses, multi-location brands a
 ## Features
 
 - One review inbox across review sites and locations, with alerts for new reviews
-- AI reply drafts; nothing is posted until a person approves it
+- AI reply drafts for a person to approve, with an option to auto-approve later ones
 - Review Generation: review requests by email and text, a review page and QR code
 - Review widgets and showcases for the business's website
 - AI Reputation: what ChatGPT, Gemini, Perplexity and Claude say about the business, an AI sentiment score and the review sites they cite
@@ -14,7 +14,7 @@ Grades.com is review management software for businesses, multi-location brands a
 
 ## Pricing
 
-Paid. Starter is $29 per location a month, Pro $149 a month and Premium $399 a month. 14-day free trial of Pro, no card needed.
+Paid. Starter is $29 per location a month, Pro $149 a month plus $75 per extra location, and Premium $399 a month plus $199 per extra location. 14-day free trial of Pro, no card needed.
 
 ## Links
 
