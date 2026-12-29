@@ -1,0 +1,14 @@
+name: "WavStock"
+description: "Generates custom sound effects and music loops from a text description, as MP3 and WAV with a commercial license, next to a free royalty-free sound library. One-time packs from $5 for 50 sounds, no subscription, plus a REST API."
+source_url: "https://wavstock.com/"
+featured: false
+category:
+  - "music-generators"
+  - "games-game-dev"
+tags:
+  - "api"
+  - "free-plan"
+collection: "audio-voice-music"
+icon_url: "https://wavstock.com/static/images/favicon.png"
+markdown: "## Overview\n\nWavStock makes custom sound effects and music loops from a text description, and also hosts a free royalty-free library of sound effects, loops, music tracks and beats. A generated sound takes about 30 seconds and comes as MP3 (192 kbps) and 16-bit WAV at 44.1 kHz, 0.5 to 22 seconds long, with an optional gapless loop. It is aimed at video editors, YouTubers, podcasters and indie game developers.\n\n## Features\n\n- Sound effects and music loops generated from a text description, up to 450 characters\n- Optional gapless loop for game ambience and background beds\n- MP3 and lossless WAV for every paid sound\n- Commercial license on paid sounds: ads, games, apps, films, podcasts and client work, no royalties and no credit line\n- Free library of sound effects, loops, music and beats; listening needs no account\n- REST API that shares the same credit balance as the website\n- Speech, voices and full songs with vocals are not supported\n\n## Pricing\n\nThe library is free, with 2 downloads a day on a free account. A new account gets 1 free generated sound as an MP3 preview. AI sounds are sold in one-time packs: Starter $5 for 50 sounds, Creator $15 for 200 sounds and Studio / API $30 for 500 sounds. Credits do not expire, nothing renews and there is no subscription. Failed generations return the credit automatically.\n\n## Links\n\n- Website: <https://wavstock.com/>\n- Pricing: <https://wavstock.com/pricing/>\n\nListed under Music Generators, Games & Game Development.\n"
+updated_at: "2026-12-29 00:30"
