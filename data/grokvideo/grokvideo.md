@@ -1,18 +1,18 @@
 ## Overview
 
-Grok Video is a browser-based AI video generator for turning text prompts or still images into watermark-free 480p (up to 15s) and 720p HD (up to 12s) clips. It works directly in the browser without requiring a credit card or recurring subscription.
-
-Users can purchase one-time pay-as-you-go credit packs that never expire, with automatic credit refunds for failed runs.
+Grok Video is a browser workspace for third-party AI video and image models. It turns a text prompt or a photo into a short clip with Grok Imagine Video 1.5, and also offers other video and image models. It is an independent product and isn't affiliated with xAI.
 
 ## Highlights
 
-- Watermark-free 480p (up to 15s) and 720p HD (up to 12s) AI video generation
-- Text-to-video and image-to-video workflows in the browser
-- One-time credit packs that never expire, no recurring subscription
-- Automatic refunds for failed generation runs
+- Text-to-video and image-to-video in the browser
+- With Grok Imagine Video 1.5, clips at 480p (up to 15 seconds) or 720p (up to 12 seconds), without a watermark
+- The credit cost is shown before each run, and failed runs are refunded in credits
 
-## Facts
+## Pricing
 
-- **Website:** [grokvideo.app](https://grokvideo.app)
-- **Category:** AI Video Generators
-- **Pricing:** One-time credit packs, no subscription required
+One free preview image a day without sign-up. Videos need paid credits, sold in one-time packs that don't expire. There is no subscription.
+
+## Links
+
+- Website: <https://grokvideo.app>
+- Pricing: <https://grokvideo.app/pricing>
