@@ -1,0 +1,24 @@
+name: "Altworthy MCP"
+description: "Hosted MCP server that lets AI assistants find alternatives to Big Tech apps and compare ownership, pricing and licensing against dated sources."
+source_url: "https://altworthy.com/agents"
+featured: false
+category:
+- "agent-infrastructure"
+tags:
+- "api"
+- "free-plan"
+collection: "models-infrastructure"
+icon_url: "https://altworthy.com/icon-512.png"
+markdown: |
+  ## Overview
+
+  Altworthy MCP connects an AI assistant to a directory of software independent of Big Tech. Ask for alternatives to Gmail, check who owns each service and compare up to four products. The responses include dated sources for checked facts.
+
+  ## Connecting
+
+  Use the Streamable HTTP endpoint at [https://altworthy.com/mcp](https://altworthy.com/mcp). The [public setup repository](https://github.com/robertkeus/altworthy-mcp) includes client configuration examples.
+
+  ## Access and pricing
+
+  Ten lookup tools work without an account or API key. The free allowance covers up to 1,000 products returned per day per person or address. Three further tools require OAuth to submit a product, propose a correction or check submission status. Vendors can pay for clearly labeled placements.
+updated_at: "2026-12-29 18:12"
