@@ -1,0 +1,12 @@
+name: "Advelum"
+description: "AI ad generator that turns product photos or an idea into image ads and videos of up to 15 seconds, for independent stores and small teams."
+source_url: "https://advelum.com/"
+featured: false
+category:
+  - "advertising"
+  - "ugc-ad-videos"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/advelum.com.ico"
+markdown: "## Overview\n\nAdvelum creates image and video ads for online stores. You start from up to five product photos, a reference ad whose look you want to adapt, or a written idea.\n\n## Features\n\n- Image ads and video ads of up to 15 seconds\n- A reference image guides the look, a short clip guides the movement\n- Several output sizes\n- Results are saved, and past inputs can be loaded again\n\n## Pricing\n\nPaid, with one-time credit packs: 500 credits for $19, 1,500 for $49 or 3,300 for $99. Credits don't expire. You can draft before signing in, but generating needs an account.\n\n## Links\n\n- Website: <https://advelum.com/>\n- Pricing: <https://advelum.com/pricing>\n"
+updated_at: "2026-12-31 08:13"
