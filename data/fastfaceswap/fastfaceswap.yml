@@ -1,0 +1,14 @@
+name: "FastFaceSwap"
+description: "FastFaceSwap swaps or restyles a webcam face in real time (face swap, anime/3D looks, outfit try-on) on cloud GPUs, so no local GPU is needed. It runs in the browser, as a Chrome extension, or as a Windows app with a 1080p virtual camera. 18 free credits, then credit packs from $9.90."
+source_url: "https://fastfaceswap.live/"
+featured: false
+category:
+  - "video-to-video"
+  - "fashion-try-on"
+tags:
+  - "browser-extension"
+  - "desktop-app"
+  - "free-trial"
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/fastfaceswap.live.ico"
+markdown: "## Overview\n\nFastFaceSwap changes a live webcam feed in real time: it can swap your face with one you have permission to use, restyle it into an anime or 3D look, or try on outfits. Rendering runs on cloud GPUs over WebRTC, so no local graphics card is needed.\n\n## Features\n\n- Real-time face swap, anime/3D restyle and outfit try-on on a live webcam feed\n- Browser studio, a Chrome extension with a virtual camera, and a Windows desktop app\n- The Windows app adds a 1080p virtual camera and a lip-synced virtual microphone for Zoom, Discord, OBS and other call or streaming apps\n- Runs on cloud GPUs, so it works on laptops without a strong graphics card\n\n## Pricing\n\n18 free credits for new accounts (about 60 seconds at 720p). Credit packs start at $9.90 and never expire; optional subscriptions start at $15 a month. Buying any pack unlocks 1080p, watermark-free output and the virtual camera.\n\n## Links\n\n- Website: <https://fastfaceswap.live/>\n- Chrome extension: <https://chromewebstore.google.com/detail/jkpbpbdlefbdmdlmoaecbdgjhogolmmo>\n- Windows desktop app: <https://github.com/fastfaceswap/fastfaceswap-desktop>\n\nListed under Video to Video, Fashion Try-On.\n"
