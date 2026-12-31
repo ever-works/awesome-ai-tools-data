@@ -1,0 +1,27 @@
+name: "The Late Edition"
+description: "Source-linked tracker for AI coding CLI releases, model API pricing, rate limits, outages, and deprecations with 6-hour updates, RSS/OPML, and llms.txt."
+source_url: "https://lidnight.app/en/intel/"
+featured: false
+category:
+- "developer-tools"
+tags:
+- "free-plan"
+- "multilingual"
+- "privacy-focused"
+collection: "coding-development"
+icon_url: "https://lidnight.app/intel/icon-512.png"
+markdown: |
+  ## Overview
+
+  The Late Edition tracks breaking changes, rate limits, pricing updates, model deprecations, and outages across AI coding CLIs (Claude Code, Codex CLI, Gemini CLI, OpenCode, Copilot CLI) and major model APIs. Every item links directly to primary vendor changelogs or status pages with dates and is refreshed every 6 hours.
+
+  ## Formats and feeds
+
+  - Web briefs in English, Korean, and Japanese at [https://lidnight.app/en/intel/](https://lidnight.app/en/intel/)
+  - Version and limit comparison guides with matching `.md` pages for LLM agents
+  - Machine-readable `llms.txt`, `llms-full.txt`, RSS/Atom/JSON feeds, and OPML bundles
+
+  ## Access and pricing
+
+  All briefs, comparison tables, RSS/OPML feeds, and Markdown/llms.txt endpoints are free to read without an account or external trackers.
+updated_at: "2026-12-31 05:00"
