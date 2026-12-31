@@ -1,0 +1,12 @@
+name: "Twistavo"
+description: "AI video studio that replaces 1 to 4 people in a filmed clip and keeps the original sound; paid, one free image."
+source_url: "https://twistavo.com"
+featured: false
+category:
+  - "video-generators"
+  - "video-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/twistavo.com.ico"
+markdown: "## Overview\n\nTwistavo is an AI video studio that replaces 1 to 4 people in a filmed clip and keeps the original sound; paid, one free image. Each person is replaced from one photo, in a clip of 4 to 120 seconds.\n\n## Pricing\n\nPaid. One free image after signup; videos need a plan or a one-time payment.\n\n## Links\n\n- Website: <https://twistavo.com>\n- Pricing: <https://twistavo.com/pricing>\n\nListed under AI Video Generators, Video to Video.\n"
+updated_at: "2026-12-31 12:00"
