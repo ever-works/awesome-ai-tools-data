@@ -1,0 +1,12 @@
+name: "Low Poly 3D"
+description: "AI generator for low poly GLB models from an image or a prompt, with free browser tools to inspect, reduce, convert and compress GLB files and 34 free CC0 models."
+source_url: "https://lowpoly3d.org/"
+featured: false
+category:
+  - "3d-generators"
+tags:
+  - "free-trial"
+collection: "design"
+icon_url: "https://icons.duckduckgo.com/ip3/lowpoly3d.org.ico"
+markdown: "## Overview\n\nLow Poly 3D generates textured low poly GLB models from a reference image or a short prompt. It also has a library of ready models and a set of GLB tools that run in the browser, so files are not uploaded.\n\n## Features\n\n- Image to 3D and text to 3D, exported as GLB\n- Browser tools: viewer, polygon reducer, LOD generator, pivot and scale, compressor\n- Converters between GLB and OBJ, GLB to STL, STL to GLB and FBX to GLB\n- 34 free CC0 models, and four themed packs with Godot demo scenes\n\n## Pricing\n\nThe browser tools and the CC0 models are free. AI generation uses credits: 100 credits for $9.99, or plans from $19.99 a month with 200 credits. Eligible new accounts get one free trial.\n\n## Links\n\n- Website: <https://lowpoly3d.org/>\n- Pricing: <https://lowpoly3d.org/pricing>\n"
+updated_at: "2026-12-31 08:13"
