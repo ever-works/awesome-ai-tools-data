@@ -1,0 +1,14 @@
+name: "DafTipul Studio GTM & RAG Actors"
+description: "Collection of five hosted tools that gather online store leads, enrich company websites with public business contacts, track hiring signals, and convert PDFs and websites into Markdown for retrieval-augmented generation."
+source_url: "https://daftipul-actors.pages.dev/"
+featured: false
+category:
+  - "lead-generation"
+  - "web-scraping"
+  - "document-extraction"
+tags:
+  - "api"
+collection: "marketing-sales"
+icon_url: "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/j0F8aZCP21T3CpPqm-actor-q6ZsoaUPJkj6cl5uY-BH1M2BKrP7-actor2-b2b-enricher.png"
+markdown: "## Overview\n\nDafTipul Studio GTM & RAG Actors is a collection of five hosted tools on Apify for sales, recruiting and AI teams. AI assistants and workflows can use the same tools through the Apify API, n8n workflows, or a remote MCP server.\n\n## Tools\n\n- [DafTipul Shopify & WooCommerce Store Leads](https://apify.com/daftipul_studio/shopify-woocommerce-store-leads-live): builds lists of Shopify and WooCommerce stores with public business contacts.\n- [DafTipul B2B Website Contact & Tech Stack Enricher](https://apify.com/daftipul_studio/b2b-website-contact-tech-enricher): extracts public business contacts, email DNS records and website technologies from company domains.\n- [DafTipul ATS Jobs & Hiring Signals](https://apify.com/daftipul_studio/multi-ats-career-jobs-hiring-intent): collects open jobs from public applicant tracking systems.\n- [DafTipul PDF to Markdown & RAG Extractor](https://apify.com/daftipul_studio/pdf-to-markdown-rag-extractor): converts digital PDFs with a text layer into Markdown and retrieval chunks. It does not perform OCR.\n- [DafTipul Website to Markdown RAG Crawler](https://apify.com/daftipul_studio/fast-website-markdown-rag-crawler): crawls documentation and content websites over HTTP and returns Markdown and retrieval chunks. It does not run a browser.\n\n## Pricing\n\nPaid, billed per result. An Apify account is required, and each run can be limited with a maximum charge.\n\n## Links\n\n- Website: <https://daftipul-actors.pages.dev/>\n- Apify: <https://apify.com/daftipul_studio>\n- Documentation and examples: <https://github.com/omeir831/appify-gtm>\n"
+updated_at: "2026-12-30 18:00"
