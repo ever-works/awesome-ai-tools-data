@@ -1,0 +1,17 @@
+name: "AudioSmith"
+description: "Free, open-source voice studio for Mac: text to speech, voice design, voice cloning with the speaker's permission, video dubbing and audiobooks with chapters."
+source_url: "https://actnow.dev/audiosmith"
+featured: false
+category:
+  - "text-to-speech"
+  - "voice-cloning"
+  - "video-translation-dubbing"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+  - "local"
+collection: "audio-voice-music"
+icon_url: "https://storage.actnow.dev/www/audiosmith/icon-2026-11.webp"
+markdown: "## Overview\n\nAudioSmith is a Mac app for making speech from text. You can pick a voice, describe one in words, or clone one from a short recording of someone who has agreed to it. It also dubs videos into another language and turns manuscripts into audiobooks.\n\n## Highlights\n\n- Models run on the Mac by default, once downloaded\n- Remote speech services can be connected as an option\n- Audiobooks export as M4B with chapters\n- Needs macOS 15 or later and Apple silicon\n\n## Pricing\n\nFree. The source code is under AGPL-3.0.\n\n## Links\n\n- Website: <https://actnow.dev/audiosmith>\n- Source code: <https://github.com/hehehai/AudioSmith>\n\nListed under Text to Speech, Voice Cloning, Video Translation & Dubbing.\n"
+updated_at: "2027-01-02 07:45"

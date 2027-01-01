@@ -1,0 +1,15 @@
+name: "VoxtMini"
+description: "Free, open-source dictation app for the Mac menu bar. Press a shortcut, speak English, Chinese or Japanese, and the text appears at the cursor."
+source_url: "https://actnow.dev/voxtmini"
+featured: false
+category:
+  - "speech-to-text"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "free-plan"
+  - "local"
+collection: "audio-voice-music"
+icon_url: "https://storage.actnow.dev/www/voxtnew/icon-2026-10.webp"
+markdown: "## Overview\n\nVoxtMini is a dictation app that stays in the Mac menu bar. You press a shortcut and talk, and the text lands in whatever app you are using. It can also translate or rewrite text you have selected.\n\n## Highlights\n\n- Dictation in English, Chinese and Japanese\n- The speech model runs on the Mac by default\n- Remote services can be connected as an option\n- Needs macOS 15 or later and Apple silicon\n\n## Pricing\n\nFree. The source code is under Apache-2.0.\n\n## Links\n\n- Website: <https://actnow.dev/voxtmini>\n- Source code: <https://github.com/hehehai/VoxtMini>\n\nListed under Speech to Text.\n"
+updated_at: "2027-01-02 07:45"
