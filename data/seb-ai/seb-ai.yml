@@ -1,0 +1,13 @@
+name: "Seb AI"
+description: "Free AI chat by Seb AI Inc, no sign-up needed; free S1 Mini/S1/S1 Pro/S2/Coder/S3 and premium S4/S4.1 models, with tools, reasoning and API access."
+source_url: "https://sebaioffical.lovable.app"
+featured: false
+category:
+  - "ai-chatbots"
+tags:
+  - "free-plan"
+  - "api"
+collection: "chatbots-assistants"
+icon_url: "https://icons.duckduckgo.com/ip3/sebaioffical.lovable.app.ico"
+markdown: "## Overview\n\nSeb AI is free AI chat by Seb AI Inc, no sign-up needed. Free models include S1 Mini, S1, S1 Pro, S2, Coder and S3, with premium S4 and S4.1; tools and reasoning are supported.\n\n## Highlights\n\n- No sign-up needed to start chatting\n- Free S1 Mini, S1, S1 Pro, S2, Coder and S3 models\n- Premium S4 and S4.1 models\n- Tools and reasoning supported\n- API access with Bearer or X-API-Key authentication and JSON\n\n## Pricing\n\nFree models are available without sign-up; S4 and S4.1 are premium.\n\n## Links\n\n- Website: <https://sebaioffical.lovable.app>\n\nListed under AI Chatbots.\n"
+updated_at: "2027-01-01 23:02"
