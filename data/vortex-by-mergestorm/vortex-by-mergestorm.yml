@@ -1,0 +1,13 @@
+name: "Vortex by Mergestorm"
+description: "GitHub App that reviews pull requests on every push, posting inline comments on possible bugs and a check run. It reads the surrounding code and the linked issue, with read-only access to code."
+source_url: "https://mergestorm.ai/ai-code-review"
+featured: false
+category:
+  - "code-review"
+tags:
+  - "free-plan"
+  - "cli"
+collection: "coding-development"
+icon_url: "https://icons.duckduckgo.com/ip3/mergestorm.ai.ico"
+markdown: "## Overview\n\nVortex is Mergestorm's AI code review app for GitHub. It reviews a pull request when it opens and after each push, reading the diff, the code around it and the GitHub issue it links to. Findings are posted as inline comments with a check run on the pull request.\n\n## Highlights\n\n- Review on demand by mentioning the app in a pull request\n- Read-only access to code: it can't push commits or merge\n- Automatic fixes come from a separate app, Mergestorm Cyclone\n- Local diff reviews through a CLI or an MCP server\n\n## Pricing\n\nThe free plan has 40 credits a month for public repositories. Private repositories start with a trial of 25 credits for up to 14 days, then get 10 credits a month. Paid plans start at $9.99 a month.\n\n## Links\n\n- Website: <https://mergestorm.ai/ai-code-review>\n- GitHub Marketplace: <https://github.com/marketplace/mergestorm-vortex>\n- Pricing: <https://mergestorm.ai/pricing>\n\nListed under Code Review.\n"
+updated_at: "2027-01-01 09:30"
