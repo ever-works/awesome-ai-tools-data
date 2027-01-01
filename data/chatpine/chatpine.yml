@@ -1,0 +1,14 @@
+name: "ChatPine"
+description: "Website chat widget that answers visitors from help pages and files the team has reviewed, and hands the conversation to a person in a shared inbox."
+source_url: "https://chatpine.com"
+featured: false
+category:
+  - "customer-support"
+tags:
+  - "free-plan"
+  - "free-trial"
+  - "no-code"
+collection: "business-finance"
+icon_url: "https://icons.duckduckgo.com/ip3/chatpine.com.ico"
+markdown: "## Overview\n\nChatPine adds AI answers and live chat to a website. A team imports help pages or files, tests the draft answers and publishes them to the chat widget. When a visitor asks for a person, the AI pauses and a teammate continues the same conversation in the inbox.\n\n## Highlights\n\n- Visitors can chat and attach files without signing in\n- One dashboard for several sites, each with its own knowledge and widget\n- Remote MCP server for working on the knowledge base from an AI client\n- The agent skill is open source under MIT-0; the chat service itself is hosted\n\n## Pricing\n\nThe free plan covers 1 website, 1 seat and 100 AI requests a month, with ChatPine branding on the widget. New teams get a 14-day trial without a card. Paid plans start at $29 a month, or $288 a year.\n\n## Links\n\n- Website: <https://chatpine.com>\n- Pricing: <https://chatpine.com/pricing>\n- Agent skill: <https://github.com/qiayanai/chatpine>\n\nListed under Customer Support.\n"
+updated_at: "2027-01-01 09:30"
