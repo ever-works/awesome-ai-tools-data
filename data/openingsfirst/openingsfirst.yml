@@ -1,0 +1,12 @@
+name: "OpeningsFirst"
+description: "Job search in ChatGPT and Claude that reads 150,000+ company career pages every day, lists new US and India jobs the day they are posted, sends alerts, and prepares the résumé and answers for a chosen job."
+source_url: "https://openingsfirst.com/"
+featured: false
+category:
+  - "job-search"
+tags:
+  - "plugin"
+collection: "life-personal"
+icon_url: "https://icons.duckduckgo.com/ip3/openingsfirst.com.ico"
+markdown: "## Overview\n\nOpeningsFirst is a job search service that reads 150,000+ company career pages every day and lists new jobs the day they are posted, with the most jobs in the US and India. It works inside ChatGPT and Claude, and sends alerts by email.\n\n## Features\n\n- Search by role, place, level, pay and remote, with the company named on every job\n- Alerts for new matching jobs\n- Résumé and application answers prepared for a chosen job; the user reviews and submits\n- US employers that filed for H-1B workers, next to their open jobs\n- Hosted MCP server with OAuth sign in, for ChatGPT, Claude, Codex and Cursor\n\n## Pricing\n\nSearching and one full application are free with an account. Further applications and direct apply links need a membership (in India, only links to jobs newer than 5 days): $29 every 3 months, renewing, or 599 rupees for 3 months paid once in India.\n\n## Links\n\n- Website: <https://openingsfirst.com/>\n- Pricing: <https://openingsfirst.com/pricing>\n- MCP server: <https://openingsfirst.com/mcp>\n\nListed under Job Search.\n"
+updated_at: "2027-01-02 06:32"
