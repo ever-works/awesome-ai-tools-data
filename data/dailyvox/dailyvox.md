@@ -8,7 +8,7 @@ Free.
 
 ## Links
 
-- Website: <https://getdailyvox.com/?utm_source=ever-works-awesome-ai-tools-data&utm_medium=listing>
+- Website: <https://getdailyvox.com/>
 - App Store: <https://apps.apple.com/app/id6760454642>
 - Google Play: <https://play.google.com/store/apps/details?id=com.dailyvox.app>
 
