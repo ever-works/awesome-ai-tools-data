@@ -1,0 +1,12 @@
+name: "QuatroChat"
+description: "QuatroChat is a live chat widget and shared team inbox for websites and online shops. Optional AI replies answer from the site content and search products from a Google Shopping feed."
+source_url: "https://quatrochat.com/"
+featured: false
+category:
+  - "customer-support"
+  - "ai-chatbots"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/quatrochat.com.ico"
+markdown: "## Overview\n\nQuatroChat is a live chat widget and shared team inbox for websites and online shops. Optional AI replies answer from the site content and search products from a Google Shopping feed. Live chat is free, AI replies are paid after the first 100.\n\n## Pricing\n\nFreemium. Live chat, shared inbox and team are free. AI replies include 100 free answers, then €19/month net for 1,000.\n\n## Links\n\n- Website: <https://quatrochat.com/>\n"
+updated_at: "2027-01-02 11:20"
