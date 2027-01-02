@@ -1,0 +1,16 @@
+name: "Dicta"
+description: "Mac app that records and transcribes meetings without a bot in the call, separates the speakers and writes a summary with action items."
+source_url: "https://actnow.dev/dicta"
+featured: false
+category:
+  - "meeting-assistants"
+  - "transcription"
+  - "recorders-note-takers"
+tags:
+  - "desktop-app"
+  - "free-trial"
+  - "local"
+collection: "productivity-work"
+icon_url: "https://storage.actnow.dev/www/dicta/icon-2026-11.webp"
+markdown: "## Overview\n\nDicta records meetings on the Mac and turns them into a transcript with the speakers separated, then writes a summary from a template you choose. It also transcribes existing audio and video files.\n\n## Highlights\n\n- No bot joins the call\n- The speech and summary models run on the Mac\n- Needs macOS 15 or later and Apple silicon\n\n## Pricing\n\n15-day free trial, then a one-time purchase: $8.99 for 2 Macs or $11.99 for 3. No subscription.\n\n## Links\n\n- Website: <https://actnow.dev/dicta>\n- Pricing: <https://actnow.dev/pricing>\n\nListed under Meeting Assistants, Transcription, Recorders & Note Takers.\n"
+updated_at: "2027-01-02 07:45"

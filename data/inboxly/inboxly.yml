@@ -1,0 +1,14 @@
+name: "Inboxly"
+description: "Mac email app that puts several accounts in one inbox, shows mail waiting for a reply first, and drafts replies with AI that runs on the Mac by default."
+source_url: "https://actnow.dev/inboxly"
+featured: false
+category:
+  - "email-assistants"
+tags:
+  - "desktop-app"
+  - "free-trial"
+  - "local"
+collection: "productivity-work"
+icon_url: "https://storage.actnow.dev/www/inboxly/icon-2026-11.webp"
+markdown: "## Overview\n\nInboxly is an email app for people with more than one account. Gmail, iCloud, Yahoo, Fastmail and other IMAP mail share one inbox, and messages waiting for your reply come first.\n\n## Highlights\n\n- Search by meaning, not only by exact words\n- Summaries, translation and reply drafts use models that run on the Mac by default\n- In beta; needs macOS 15 or later and Apple silicon\n\n## Pricing\n\n15-day free trial, then a one-time purchase: $8.99 for 2 Macs or $11.99 for 3. No subscription.\n\n## Links\n\n- Website: <https://actnow.dev/inboxly>\n- Pricing: <https://actnow.dev/pricing>\n\nListed under Email Assistants.\n"
+updated_at: "2027-01-02 07:45"
