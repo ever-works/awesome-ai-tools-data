@@ -1,6 +1,6 @@
 ## Overview
 
-MartLLM is a hosted marketplace for AI models, formerly called UberLLM. One key reaches more than 1,300 chat, image, video, speech and music models, and independent sellers and partner providers serve the calls. Requests use the OpenAI or Anthropic format, so an existing client works by changing the base URL.
+MartLLM is a hosted marketplace for AI models, formerly called UberLLM. One key reaches more than 1,000 chat, image, video, speech and music models, and independent sellers and partner providers serve the calls. Requests use the OpenAI or Anthropic format, so an existing client works by changing the base URL.
 
 ## Features
 
